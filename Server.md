@@ -1,10 +1,10 @@
-# Prerequisites
+## Prerequisites
 At least 1 open port.
 The knowledge of your own ip
 Python (3.9 >>>) Installed
 A magical tome (maybe not)
 
-# Run the server
+### Run the server
 
 To run a server, download the server.py from the github, then run the server.py, on older version you would have to enter the port and ip every startup, on newer versions a config will be created at the root of the folder with the server.py you must edit the config to have your IP and port and also change the 'start' value to true.
 Once completed the server will run and bind to those ports.
