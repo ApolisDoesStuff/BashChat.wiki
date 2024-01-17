@@ -1,4 +1,4 @@
-[[prerequisites]]]
+<<<Prerequisites>>>
 At least 1 open port.
 The knowledge of your own ip
 Python (3.9 >>>) Installed
